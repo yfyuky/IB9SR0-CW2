@@ -1,0 +1,9 @@
+item_type,category_clean,total_loans,valid_returns,late_returns,total_fines_gbp
+Audiobook,Fiction,351,338,44,45.0
+Audiobook,Non-fiction,293,285,42,50.8
+Book,Children,753,724,117,0.0
+Book,Fiction,1543,1475,231,295.4
+Book,Non-fiction,1401,1343,206,257.8
+Book,Reference,441,424,73,93.8
+DVD,Children,241,227,32,0.0
+DVD,Film,947,900,155,830.0

@@ -1,0 +1,16 @@
+table,check,issues_found,action
+items,category_variants,144,Standardized casing/spelling
+items,cost_with_pound_sign,72,Stripped £ and cast to float
+items,cost_missing,24,Retained as NaN
+members,exact_duplicates,24,Dropped exact duplicates
+members,age_band_variants,64,Standardized age bands
+members,postcode_missing,32,Retained as NaN
+members,near_duplicate_member_ids,8,Kept first standardized record per member_id
+loans,exact_duplicates,60,Dropped exact duplicates
+loans,variant_d_unmatched_branch_name,0,Joined on trimmed lowercase branch_name
+loans,return_before_loan,12,Flagged in flag_return_before_loan
+loans,fine_with_pound_sign,38,Stripped £ and cast to float
+loans,negative_fines,6,Flagged in flag_negative_fine
+loans,fine_outliers_over_10gbp,3,Flagged in flag_outlier_fine
+loans,orphan_member_id,60,Flagged in flag_orphan_member
+loans,orphan_item_id,30,Flagged in flag_orphan_item

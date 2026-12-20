@@ -1,0 +1,97 @@
+branch_id,branch_name,area,loan_month,total_loans,valid_returns,late_returns,total_fines_gbp,late_return_rate
+B01,Abbeygate,North,2025-01,104,102,16,40.2,0.1569
+B01,Abbeygate,North,2025-02,93,92,17,21.2,0.1848
+B01,Abbeygate,North,2025-03,97,95,17,32.6,0.1789
+B01,Abbeygate,North,2025-04,90,88,15,22.4,0.1705
+B01,Abbeygate,North,2025-05,116,115,21,61.4,0.1826
+B01,Abbeygate,North,2025-06,101,100,17,18.2,0.17
+B01,Abbeygate,North,2025-07,125,123,16,36.4,0.1301
+B01,Abbeygate,North,2025-08,135,131,25,53.199999999999996,0.1908
+B01,Abbeygate,North,2025-09,99,97,14,20.8,0.1443
+B01,Abbeygate,North,2025-10,85,82,7,25.0,0.0854
+B01,Abbeygate,North,2025-11,112,111,20,46.2,0.1802
+B01,Abbeygate,North,2025-12,88,52,4,2.2,0.0769
+B02,Brookfield,North,2025-01,48,47,4,9.2,0.0851
+B02,Brookfield,North,2025-02,38,38,4,19.4,0.1053
+B02,Brookfield,North,2025-03,62,61,10,31.4,0.1639
+B02,Brookfield,North,2025-04,52,51,9,7.0,0.1765
+B02,Brookfield,North,2025-05,63,62,12,23.4,0.1935
+B02,Brookfield,North,2025-06,49,47,8,14.0,0.1702
+B02,Brookfield,North,2025-07,80,80,11,20.400000000000002,0.1375
+B02,Brookfield,North,2025-08,76,75,6,12.4,0.08
+B02,Brookfield,North,2025-09,50,50,13,18.8,0.26
+B02,Brookfield,North,2025-10,73,72,9,11.4,0.125
+B02,Brookfield,North,2025-11,57,57,10,20.4,0.1754
+B02,Brookfield,North,2025-12,49,27,6,3.4,0.2222
+B03,Castlemere,East,2025-01,84,82,15,20.8,0.1829
+B03,Castlemere,East,2025-02,75,71,13,24.2,0.1831
+B03,Castlemere,East,2025-03,78,78,10,18.2,0.1282
+B03,Castlemere,East,2025-04,82,80,17,38.6,0.2125
+B03,Castlemere,East,2025-05,76,76,11,10.4,0.1447
+B03,Castlemere,East,2025-06,88,88,10,11.2,0.1136
+B03,Castlemere,East,2025-07,127,125,21,29.6,0.168
+B03,Castlemere,East,2025-08,123,115,20,24.8,0.1739
+B03,Castlemere,East,2025-09,69,69,10,7.6,0.1449
+B03,Castlemere,East,2025-10,95,94,21,50.6,0.2234
+B03,Castlemere,East,2025-11,75,74,7,4.8,0.0946
+B03,Castlemere,East,2025-12,64,42,7,5.4,0.1667
+B04,Dunmore,East,2025-01,46,41,5,20.200000000000003,0.122
+B04,Dunmore,East,2025-02,28,27,5,6.0,0.1852
+B04,Dunmore,East,2025-03,36,36,5,17.4,0.1389
+B04,Dunmore,East,2025-04,40,39,5,16.2,0.1282
+B04,Dunmore,East,2025-05,32,31,3,5.0,0.0968
+B04,Dunmore,East,2025-06,38,38,7,2.6,0.1842
+B04,Dunmore,East,2025-07,51,50,7,7.800000000000001,0.14
+B04,Dunmore,East,2025-08,53,51,11,21.8,0.2157
+B04,Dunmore,East,2025-09,44,44,6,2.4,0.1364
+B04,Dunmore,East,2025-10,35,35,4,6.0,0.1143
+B04,Dunmore,East,2025-11,28,27,5,12.8,0.1852
+B04,Dunmore,East,2025-12,27,16,2,2.6,0.125
+B05,Elmstead,South,2025-01,71,68,13,17.2,0.1912
+B05,Elmstead,South,2025-02,64,62,8,12.0,0.129
+B05,Elmstead,South,2025-03,81,81,15,33.6,0.1852
+B05,Elmstead,South,2025-04,72,72,7,8.6,0.0972
+B05,Elmstead,South,2025-05,82,80,11,7.0,0.1375
+B05,Elmstead,South,2025-06,68,67,11,9.2,0.1642
+B05,Elmstead,South,2025-07,106,105,14,27.0,0.1333
+B05,Elmstead,South,2025-08,96,94,15,28.8,0.1596
+B05,Elmstead,South,2025-09,71,70,10,14.2,0.1429
+B05,Elmstead,South,2025-10,82,80,14,16.6,0.175
+B05,Elmstead,South,2025-11,61,61,13,31.6,0.2131
+B05,Elmstead,South,2025-12,63,42,5,11.4,0.119
+B06,Fairholme,South,2025-01,56,56,8,21.400000000000002,0.1429
+B06,Fairholme,South,2025-02,40,40,9,12.799999999999999,0.225
+B06,Fairholme,South,2025-03,54,54,7,7.2,0.1296
+B06,Fairholme,South,2025-04,50,50,10,5.6,0.2
+B06,Fairholme,South,2025-05,52,52,5,16.2,0.0962
+B06,Fairholme,South,2025-06,44,43,10,11.2,0.2326
+B06,Fairholme,South,2025-07,65,63,14,40.2,0.2222
+B06,Fairholme,South,2025-08,64,63,9,17.8,0.1429
+B06,Fairholme,South,2025-09,50,49,9,11.0,0.1837
+B06,Fairholme,South,2025-10,47,46,8,11.4,0.1739
+B06,Fairholme,South,2025-11,56,56,8,18.6,0.1429
+B06,Fairholme,South,2025-12,37,23,5,7.2,0.2174
+B07,Greystone,West,2025-01,65,63,10,7.6,0.1587
+B07,Greystone,West,2025-02,48,48,5,6.6,0.1042
+B07,Greystone,West,2025-03,45,44,7,10.6,0.1591
+B07,Greystone,West,2025-04,39,38,6,11.8,0.1579
+B07,Greystone,West,2025-05,41,41,10,18.2,0.2439
+B07,Greystone,West,2025-06,42,42,8,21.2,0.1905
+B07,Greystone,West,2025-07,64,63,13,13.8,0.2063
+B07,Greystone,West,2025-08,63,61,14,29.6,0.2295
+B07,Greystone,West,2025-09,51,51,10,14.2,0.1961
+B07,Greystone,West,2025-10,44,42,8,16.0,0.1905
+B07,Greystone,West,2025-11,45,45,2,13.0,0.0444
+B07,Greystone,West,2025-12,33,20,3,10.799999999999999,0.15
+B08,Harlow Green,West,2025-01,35,35,4,2.8,0.1143
+B08,Harlow Green,West,2025-02,39,39,6,3.5999999999999996,0.1538
+B08,Harlow Green,West,2025-03,31,30,4,2.2,0.1333
+B08,Harlow Green,West,2025-04,37,37,8,26.0,0.2162
+B08,Harlow Green,West,2025-05,29,28,3,1.2000000000000002,0.1071
+B08,Harlow Green,West,2025-06,34,34,4,6.2,0.1176
+B08,Harlow Green,West,2025-07,49,49,4,12.0,0.0816
+B08,Harlow Green,West,2025-08,54,54,5,6.0,0.0926
+B08,Harlow Green,West,2025-09,33,32,4,11.6,0.125
+B08,Harlow Green,West,2025-10,36,34,4,0.4,0.1176
+B08,Harlow Green,West,2025-11,30,29,4,4.0,0.1379
+B08,Harlow Green,West,2025-12,45,26,3,5.8,0.1154
